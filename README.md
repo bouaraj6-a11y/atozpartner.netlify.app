@@ -1,0 +1,1 @@
+# atozpartner.netlify.app
